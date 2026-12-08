@@ -3,7 +3,7 @@
 // address or LinkedIn profile URL when ready to make them visible on the site.
 const CONTACT = {
   email: '',             // Example: 'hello@your-personal-email.com'
-  linkedin: ''           // Example: 'https://www.linkedin.com/in/your-username/'
+  linkedin: 'https://www.linkedin.com/in/shaidul-shakil/'
 };
 
 const menuButton = document.querySelector('.menu-toggle');
